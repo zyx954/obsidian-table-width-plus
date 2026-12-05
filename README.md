@@ -2,6 +2,8 @@
 
 Resize Markdown table columns and rows in Obsidian by dragging their borders.
 
+![Demo](assets/demo.gif)
+
 - **Independent columns**: dragging one column border changes only that column; the others keep their width.
 - **Row heights**: drag a row's bottom border to make it taller.
 - **Stable identity**: widths are stored per note path and per table position in the note, so they survive adding rows or columns and renaming or moving the note.
