@@ -1,0 +1,13 @@
+{
+  "name": "table-width-plus",
+  "version": "0.3.0",
+  "description": "Drag table borders to set column widths and row heights without changing the other columns. Widths survive new rows, new columns and note renames.",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "build": "node --check main.js",
+    "test": "node --check main.js && node --test test/"
+  },
+  "author": "Marshall",
+  "license": "MIT"
+}

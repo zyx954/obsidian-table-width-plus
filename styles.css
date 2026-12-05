@@ -1,0 +1,36 @@
+/* Links and buttons read these variables; cells get an explicit rule that outranks Obsidian's. */
+body.tw-col-resize {
+  --cursor: col-resize;
+  --cursor-link: col-resize;
+  cursor: col-resize;
+}
+body.tw-col-resize .markdown-source-view.mod-cm6 :is(th, td),
+body.tw-col-resize .markdown-rendered :is(th, td) {
+  cursor: col-resize;
+}
+body.tw-row-resize {
+  --cursor: row-resize;
+  --cursor-link: row-resize;
+  cursor: row-resize;
+}
+body.tw-row-resize .markdown-source-view.mod-cm6 :is(th, td),
+body.tw-row-resize .markdown-rendered :is(th, td) {
+  cursor: row-resize;
+}
+.markdown-rendered .el-table:has(> table.tw-frozen) {
+  overflow-x: auto;
+}
+/* Obsidian sets table cell wrapping through this variable. */
+.tw-measure {
+  --table-white-space: nowrap;
+  white-space: nowrap;
+}
+/* Fixed layout lets unbreakable text (URLs, code) spill into the next column; break it instead. */
+table.tw-frozen {
+  table-layout: fixed;
+  max-width: none;
+}
+table.tw-frozen th, table.tw-frozen td {
+  overflow-wrap: anywhere;
+  overflow: hidden;
+}

@@ -1,0 +1,10 @@
+{
+  "id": "table-width-plus",
+  "name": "Table Width Plus",
+  "version": "0.3.0",
+  "minAppVersion": "1.13.7",
+  "description": "Drag table borders to set column widths and row heights without changing the other columns. Widths survive new rows, new columns and note renames.",
+  "author": "Marshall",
+  "isDesktopOnly": true,
+  "authorUrl": "https://github.com/zyx954"
+}
